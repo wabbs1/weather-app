@@ -1,0 +1,30 @@
+import tkinter as tk
+import tkinter.font as tkFont
+root = tk.Tk(className="window")
+root.grid_columnconfigure(0, weight=0)
+title = tk.Label(root, text="Weather App")
+title.grid(row=0,column=1,columnspan=3,padx=(200,100))
+region_prompt_label=tk.Label(root,text="enter a country/region",padx=3,pady=5)
+region_prompt_label.grid(row=0,column=0)
+region_prompt_textbox=tk.Entry(root,width=20)
+region_prompt_textbox.grid(row=1,column=0,sticky="w")
+get_weather_button=tk.Button(root,text="get weather")
+get_weather_button.grid(row=1,column=1,padx=1,sticky="w")
+date_text_label=tk.Label(root,text="date")
+date_text_label.grid(row=1,column=2,padx=(0,0))
+time_text_label=tk.Label(root,text="time")
+time_text_label.grid(row=1,column=3)
+icon_canvas = tk.Canvas(root, width=100, height=100, bg="lightgray", highlightthickness=1, highlightbackground="black")
+icon_canvas.grid(row=2, column=2, columnspan=2, pady=10)
+
+weather_description_text_label=tk.Label(root,text="weather description")
+weather_description_text_label.grid(row=3,column=2)
+temperature_text_label=tk.Label(root,text="temperature")
+temperature_text_label.grid(row=3,column=3)
+
+humidity_text_label=tk.Label(root,text="humidity")
+humidity_text_label.grid(row=4,column=2)
+feels_like_temp_text_label=tk.Label(root,text="feels like")
+feels_like_temp_text_label.grid(row=4,column=3)
+
+root.mainloop()
